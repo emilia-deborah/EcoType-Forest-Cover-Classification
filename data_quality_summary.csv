@@ -1,0 +1,14 @@
+,dtype,missing_count,missing_percent,unique_values
+Elevation,int64,0,0.0,1665
+Aspect,int64,0,0.0,361
+Slope,int64,0,0.0,60
+Horizontal_Distance_To_Hydrology,int64,0,0.0,435
+Vertical_Distance_To_Hydrology,int64,0,0.0,440
+Horizontal_Distance_To_Roadways,int64,0,0.0,5785
+Hillshade_9am,int64,0,0.0,177
+Hillshade_Noon,int64,0,0.0,144
+Hillshade_3pm,int64,0,0.0,247
+Horizontal_Distance_To_Fire_Points,int64,0,0.0,5827
+Wilderness_Area,int64,0,0.0,4
+Soil_Type,int64,0,0.0,39
+Cover_Type,object,0,0.0,7

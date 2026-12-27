@@ -1,0 +1,5 @@
+feature,skewness_before,skewness_after
+Horizontal_Distance_To_Hydrology,0.9907673820722253,-2.15142047301993
+Vertical_Distance_To_Hydrology,1.786986512394816,-1.3467324419214435
+Horizontal_Distance_To_Roadways,-0.059482844077756405,-1.3569300988445017
+Horizontal_Distance_To_Fire_Points,0.3654100002243937,-1.1166782307392407

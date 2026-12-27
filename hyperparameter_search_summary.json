@@ -1,0 +1,9 @@
+{
+  "best_params": {
+    "classifier__n_estimators": 120,
+    "classifier__min_samples_leaf": 2,
+    "classifier__max_features": "sqrt",
+    "classifier__max_depth": 20
+  },
+  "best_cv_macro_f1": 0.893625797595551
+}
